@@ -1,5 +1,10 @@
-## Deeltaak UI Events 
-
+## Deeltaak UI Events  
+Definition of done:
+- [ ] Je hebt minstens tien interactie experimenten in code geïmplementeerd;
+- [ ] Alle schetsen voor interacties zijn opgenomen in je wiki;
+- [ ] Bij elke schets staat een korte beschrijving van de interactie;
+- [ ] Bij elke schets staat een korte uitleg hoe je code werkt;
+- [ ] Je werk is te bekijken via GitHub Pages;
 
 ``` javascript
 cheat sheet javascript events: 
@@ -22,14 +27,6 @@ Media = (loadeddata, loadedmetadata, loadstart, abort, error, pause, play, stall
 
 Miscellaneous = (transitionend, message, popstate, show, offline, online, touchcancel touchstart, storage, toggle, wheel, touched, touchmove)
 ```
-
-## Analyseren 
-Definition of done:
-- [ ] Je hebt minstens tien interactie experimenten in code geïmplementeerd;
-- [ ] Alle schetsen voor interacties zijn opgenomen in je wiki;
-- [ ] Bij elke schets staat een korte beschrijving van de interactie;
-- [ ] Bij elke schets staat een korte uitleg hoe je code werkt;
-- [ ] Je werk is te bekijken via GitHub Pages;
  
 Bronnen: 
 - [JavaScript events](https://omken.medium.com/javascript-events-cheat-sheet-9a4e840300b1)
